@@ -1,13 +1,13 @@
 class Findest < Formula
   desc "Fast, keyboard-friendly file browser for macOS"
   homepage "https://github.com/ariel-bentu/findest"
-  url "https://github.com/ariel-bentu/findest/releases/download/v0.11.0/findest-0.11.0-macos.tar.gz"
-  sha256 "c9baa91143c889afa72faa73b84cc323f1080f0bd7b93efee07a78f38e33b318"
+  url "https://github.com/ariel-bentu/findest/releases/download/v0.12.0/findest-0.12.0-macos.tar.gz"
+  sha256 "db0a36bad3b134bb42fff9da4f563f750c8b13bbdfd1257646be1e507bfe5e06"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/ariel-bentu/findest/releases/download/v0.11.0"
-    sha256 cellar: :any_skip_relocation, all: "13d781d02f84a4a99cd9a8114fcc5d6f8a5b6451ebb5793907dd654ae79f60ac"
+    root_url "https://github.com/ariel-bentu/findest/releases/download/v0.12.0"
+    sha256 cellar: :any_skip_relocation, all: "a2de9ea8c58179bf2da7db04b05cbaec0760b9dcf1be6d3d4fc0920a78e042e3"
   end
 
   depends_on :macos
